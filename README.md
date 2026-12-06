@@ -1,26 +1,55 @@
-# Olá, mundo! 👋
+# Hey, I'm Gabriel Machado 👋
 
-Eu sou [Gabriel](), um desenvolvedor web Full Stack apaixonado por tecnologia e criação de soluções incríveis na web. Adoro aprender e explorar novas tecnologias para me aperfeiçoar e ajudar a construir um mundo melhor através do desenvolvimento.
+**Staff AI Engineer | Agentic Systems | AI Infrastructure**
 
-## 🚀 Habilidades
+I build AI systems that go beyond prototypes — designed to operate at scale, solve real-world problems, and deliver measurable business impact.
 
-- 🌐 Front-end: HTML, CSS, JavaScript, ReactJS, Django
-- ⚙️ Back-end: NodeJS, Express, TypeScript, Python, Django
-- 🛢️ Banco de Dados: MongoDB, MySQL
-- 🔧 Ferramentas: Git, GitHub, Visual Studio Code
-- 🌱 Estou atualmente aprendendo: Python
+Currently working as a Staff AI Engineer at Stone. Previously at CloudWalk (InfinitePay), where I developed production-grade autonomous agents for the fintech industry.
 
-## 📦 Projetos
+## ⚡ Impact
 
-Aqui estão alguns dos meus projetos que estou orgulhoso de compartilhar:
+- AI agents that contributed to approximately R$300M in business results.
+- AI systems handling around 60,000 conversations per month.
+- Autonomous sales agents delivering performance comparable to top-performing human sales teams.
+- Invited speaker at an OpenAI event.
 
-1. [Social-media-app](https://github.com/GabrielRodriguesMachado/social-media-app) - Um aplicativo de rede social.
-2. [A-chat-app](https://github.com/GabrielRodriguesMachado/a-chat-app) - É um aplicativo de chat em tempo real que permite que várias pessoas se conectem simultaneamente e participem da mesma conversa.
-3. [A-car-shop](https://github.com/GabrielRodriguesMachado/a-car-shop) - Este projeto é uma API de gerenciamento de veículos.
+## 🧠 What I'm Working On
 
-## 📫 Entre em contato comigo
+My current interests and personal engineering projects include:
 
-Sinta-se à vontade para entrar em contato comigo sobre oportunidades de trabalho, colaborações em projetos ou qualquer outra dúvida:
+- **Agent Runtimes** — building execution engines for autonomous AI systems using Python and Rust.
+- **Autonomous Software Engineering** — transforming GitHub issues into pull requests through coding agents, with human approval and automated reviews.
+- **Agent Orchestration** — managing concurrent agents, persistent execution environments, and distributed workloads.
+- **Persistent Memory** — exploring long-term memory and context management for autonomous agents.
+- **Generative UI** — building dynamic interfaces and independent publishing systems for AI-generated experiences.
+- **LLM Evaluation** — improving agent reliability, observability, and execution quality.
 
-- 📧 E-mail: [gabrm123@gmail.com](mailto:gabrm123@gmail.com)
-- 💼 LinkedIn: [linkedin.com/in/gabriel-rodrigues-machado-dev](https://www.linkedin.com/in/gabriel-rodrigues-machado-dev/)
+## 🛠️ Engineering Stack
+
+| Domain | Technologies |
+|---|---|
+| Languages | Python, TypeScript, Rust, Elixir |
+| AI & Agents | LangGraph, LangChain, Letta |
+| Infrastructure | Kubernetes, Docker, Terraform |
+| Data & Messaging | PostgreSQL, Redis, Kafka |
+| Observability | Datadog, Sentry |
+| Developer Tools | Codex, GitHub, Linear |
+
+## 🔬 What I Believe In
+
+- AI agents should be evaluated by real-world outcomes, not just benchmarks.
+- Reliable agentic systems require strong engineering foundations.
+- Models are only one component of a successful AI architecture.
+- Observability, evaluation, and execution control are first-class concerns.
+
+I'm particularly interested in the intersection of AI research, systems engineering, and the future of software development.
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with people building the next generation of AI infrastructure, autonomous agents, and developer tools.
+
+[LinkedIn](https://www.linkedin.com/in/gabriel-rodrigues-machado-dev/) · [X](https://x.com/gabrm123) · [GitHub](https://github.com/GabrielRodriguesMachado)
+
+---
+
+*Building the infrastructure for a world where AI agents are an integral part of software engineering.*
